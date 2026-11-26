@@ -42,6 +42,8 @@ I have experience with **state management (Cubit/BLoC)**, **REST API integration
 
 ## 🛠️ Technical Skills
 
+<div align="center">
+
 ### Languages
 
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -84,6 +86,8 @@ I have experience with **state management (Cubit/BLoC)**, **REST API integration
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 ![CLion](https://img.shields.io/badge/CLion-000000?style=for-the-badge&logo=clion&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
 
 ---
 

@@ -109,9 +109,7 @@ I have experience with **state management (Cubit/BLoC)**, **REST API integration
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/abdelwahab_123/)
 [![AtCoder](https://img.shields.io/badge/AtCoder-000000?style=for-the-badge&logo=atcoder&logoColor=white)](https://atcoder.jp/users/abdelwahab)
 
-[![Codeforces Rating](https://codeforces-readme-stats.vercel.app/api/badge?username=Abdelwahab)](https://codeforces.com/profile/Abdelwahab)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-2600%2B-1abc9c?style=for-the-badge&logo=codeforces&logoColor=white)
-![Max Rating](https://img.shields.io/badge/Max%20Rating-1715-7aa2f7?style=for-the-badge&logo=codeforces&logoColor=white)
+[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=Abdelwahab&theme=tokyonight&hide=contribution)](https://codeforces.com/profile/Abdelwahab)
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/abdelwahab_123?theme=tokyo-night&font=Fira%20Code)](https://leetcode.com/u/abdelwahab_123/)
 

@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelwahab-elrashidy-b74695298)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201027234290)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/abdelwahab.elrashidy/)
-[![Resume](https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://github.com/user-attachments/files/35838048/Abdelwahab_Emad_Elrashidy.pdf)
+[![Resume](https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://github.com/abdelwahab-emad/abdelwahab-emad/blob/main/Abdelwahab_Emad_Elrashidy.pdf)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=abdelwahab-emad&label=Profile%20views&color=7aa2f7&style=for-the-badge)
 
